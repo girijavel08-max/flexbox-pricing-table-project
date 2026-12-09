@@ -5,7 +5,7 @@
 A clean and modern **Pricing Table** built using **HTML5** and **CSS3 (Flexbox)**. This project displays three subscription plans (**Basic**, **Standard**, and **Premium**) and adapts seamlessly to desktop, tablet, and mobile screens.
 
 ## 🚀 Live Demo
-🔗 **[View Live Website](https://github.io)**
+🔗 **[View Live Website][https://girijavel08-max.github.io/flexbox-pricing-table-project/](url)
  
 
 ## ✨ Features
